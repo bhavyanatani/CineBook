@@ -20,6 +20,56 @@ The backend is built using a modern **Node.js + Express** stack, connecting to a
 
 ---
 
+## 🚀 Getting Started
+
+### Prerequisites
+- **Node.js** (v14 or higher recommended)
+- **PostgreSQL** (running locally or remotely)
+- **Cloudinary Account** (for handling image uploads)
+
+### Installation & Setup
+
+1. **Clone the repository:**
+   ```bash
+   git clone <repository-url>
+   cd TicketBooking/Backend
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Configure Environment Variables:**
+   Create a `.env` file in the root of the `Backend` directory and define the following variables required to run the application:
+   ```env
+   # Database Configuration
+   DB_USER=postgres             # PostgreSQL username
+   DB_HOST=localhost            # Database host
+   DB_NAME=booking_db           # Database name
+   DB_PASSWORD=your_password    # PostgreSQL password
+   DB_PORT=5432                 # Database port (default is 5432)
+
+   # Authentication
+   JWT_SECRET=your_secret_key   # Secret for signing JWT authentication tokens
+
+   # Cloudinary (Image Uploads)
+   CLOUDINARY_CLOUD_NAME=name   # Cloudinary cloud name
+   CLOUDINARY_API_KEY=api_key   # Cloudinary API key
+   CLOUDINARY_API_SECRET=secret # Cloudinary API secret
+   ```
+
+4. **Start the Development Server:**
+   ```bash
+   # Run in development mode (if nodemon is configured)
+   npm run dev
+
+   # Standard node execution
+   npm start
+   ```
+
+---
+
 ## 💾 Database Schema
 
 The database uses PostgreSQL and contains highly normalized relational tables to handle a massive volume of transactions without data anomalies.
